@@ -19,7 +19,7 @@ Aplikasi desktop **Java Swing GUI** (beserta mode konsol CLI) yang menyimulasika
 ## Struktur Repositori
 
 ```text
-vet-store-gui/
+vetstore/
 ├── src/
 │   ├── SistemVetStore.java   # Model data, algoritma inti, dan antarmuka konsol (CLI)
 │   └── VetStoreGUI.java      # Antarmuka grafis Java Swing (7 tab + visualisasi BST & Graph)
