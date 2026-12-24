@@ -122,11 +122,3 @@ Memodelkan **10 wilayah** sebagai simpul (*vertex*) dan **16 ruas jalan berbobot
 | 7. Graph Malang Raya (Dijkstra) | ![Graph](screenshots/07_graph.png) |
 
 ---
-
-## Pembagian Presentasi Video (3 Anggota, ±8–12 Menit)
-
-| Anggota | Materi yang Dibawakan |
-|---|---|
-| **Anggota 1** | Pembukaan, Gambaran Data Vet Store (Tab Katalog), Demo **Sorting** (harga jual naik) & **Searching** (`"vaksin"`, `2007`, `9999`) |
-| **Anggota 2** | Demo **BST** (visual pohon, search `2014`, inorder, predecessor/successor `2010`) & **Greedy** (restock `1000000` maks. `10`, rute semua wilayah) |
-| **Anggota 3** | Demo **Huffman Coding** (`"aabbbc"` & kategori–hewan), **Graph Dijkstra** (Batu → Kepanjen & jarak dari Dinoyo), Penutup |
