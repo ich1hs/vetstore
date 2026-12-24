@@ -1,0 +1,15 @@
+# Compiled Java classes & build outputs
+*.class
+out/
+bin/
+build/
+
+# Auto-generated screenshot output folder
+screenshots_vet_gui/
+
+# IDE & OS metadata
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
